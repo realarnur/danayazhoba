@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Сөз зергері</title>
+<meta name="description" content="«Сленгтен әдеби сөзге: 8–10 жасар балалардың сөздік қорын дамыту» ғылыми жобасының интерактивті платформасы.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 3h12l4 6-10 12L2 9z' fill='%232fa9f5' stroke='%231f2f46' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Белгішелер мен кейіпкер -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"/></symbol>
+    <symbol id="i-quiz" viewBox="0 0 24 24"><path d="M10 6h11M10 12h11M10 18h11M3 6l1.5 1.5L7.5 4.5M3 12l1.5 1.5 3-3M3.5 18h3"/></symbol>
+    <symbol id="i-steth" viewBox="0 0 24 24"><path d="M6 3H5v6a5 5 0 0 0 10 0V3h-1M10 14v1a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="11" r="2"/></symbol>
+    <symbol id="i-gem" viewBox="0 0 24 24"><path d="M6 3h12l4 6-10 12L2 9zM2 9h20M12 21L8 9l4-6 4 6z"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M5 20V11M11 20V5M17 20v-7M2 20h20"/></symbol>
+    <symbol id="i-speaker" viewBox="0 0 24 24"><path d="M11 5L6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9.5 9.5 0 0 1 0 13"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.2 6.6.7-5 4.5 1.5 6.6L12 17.1l-6 3.4 1.5-6.6-5-4.5 6.6-.7z"/></symbol>
+    <symbol id="i-pill" viewBox="0 0 24 24"><path d="M10.5 3.5a5 5 0 0 1 7 7l-7 7a5 5 0 0 1-7-7zM7 7l7 7"/></symbol>
+    <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 21c0-9 6-15 16-16-1 10-7 16-16 16zM5 21l9-9"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16zM14 6l4 4"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H4v-7h16v7h-2M7 14h10v7H7z"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></symbol>
+
+    <linearGradient id="g-coat" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3f1fc"/></linearGradient>
+    <linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe2c6"/><stop offset="1" stop-color="#f7c9a1"/></linearGradient>
+
+    <!-- Сөз дәрігері кейіпкері -->
+    <symbol id="doctor" viewBox="0 0 200 240">
+      <ellipse cx="100" cy="232" rx="62" ry="7" fill="#123a5c" opacity=".16"/>
+      <path d="M44 228c-2-52 10-78 30-90 16-8 36-8 52 0 20 12 32 38 30 90z" fill="url(#g-coat)" stroke="#1f2f46" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M100 140v88" stroke="#c9dff2" stroke-width="3"/>
+      <path d="M84 136l16 28 16-28" fill="#2fa9f5" stroke="#1f2f46" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M76 140c-10 26-6 46 12 50 14 3 22-6 22-16" fill="none" stroke="#1f2f46" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="110" cy="172" r="8" fill="#ffd23f" stroke="#1f2f46" stroke-width="4"/>
+      <rect x="122" y="178" width="22" height="22" rx="5" fill="#2fbf71" stroke="#1f2f46" stroke-width="3"/>
+      <path d="M133 183v12M127 189h12" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+      <path d="M48 170c-14 10-18 26-12 36" fill="none" stroke="#1f2f46" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="38" cy="208" r="9" fill="url(#g-skin)" stroke="#1f2f46" stroke-width="4"/>
+      <path d="M152 168c14 6 22 0 26-12" fill="none" stroke="#1f2f46" stroke-width="4" stroke-linecap="round"/>
+      <g transform="rotate(-35 180 146)"><rect x="166" y="136" width="30" height="16" rx="8" fill="#fff" stroke="#1f2f46" stroke-width="3.5"/><path d="M181 136h7a8 8 0 0 1 0 16h-7z" fill="#ffd23f" stroke="#1f2f46" stroke-width="3.5"/></g>
+      <circle cx="100" cy="90" r="48" fill="url(#g-skin)" stroke="#1f2f46" stroke-width="4"/>
+      <path d="M54 82c0-26 20-42 46-42s46 16 46 42c-10-8-24-12-36-10-16-8-36-4-56 10z" fill="#2b2f45"/>
+      <path d="M58 60c12-26 72-26 84 0l-2 10c-26-12-54-12-80 0z" fill="#fff" stroke="#1f2f46" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M100 44v14M93 51h14" stroke="#2fbf71" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="82" cy="94" r="12" fill="#fff" fill-opacity=".55" stroke="#1f2f46" stroke-width="3.5"/>
+      <circle cx="118" cy="94" r="12" fill="#fff" fill-opacity=".55" stroke="#1f2f46" stroke-width="3.5"/>
+      <path d="M94 94h12" stroke="#1f2f46" stroke-width="3.5"/>
+      <circle cx="83" cy="95" r="4.5" fill="#1f2f46"/><circle cx="119" cy="95" r="4.5" fill="#1f2f46"/>
+      <circle cx="84.5" cy="93" r="1.6" fill="#fff"/><circle cx="120.5" cy="93" r="1.6" fill="#fff"/>
+      <circle cx="70" cy="112" r="6" fill="#ff8fa3" opacity=".6"/><circle cx="130" cy="112" r="6" fill="#ff8fa3" opacity=".6"/>
+      <path d="M88 114c6 9 18 9 24 0" fill="none" stroke="#1f2f46" stroke-width="4" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="top-in">
+    <a class="logo" href="#home" aria-label="Басты бет">
+      <span class="logo-mark"><svg><use href="#i-gem"/></svg></span>
+      <span class="logo-txt"><b>Сөз зергері</b><small>Сленгтен әдеби сөзге</small></span>
+    </a>
+    <nav class="tabs" aria-label="Негізгі мәзір">
+      <a href="#home" data-r="home">Басты бет</a>
+      <a href="#alem" data-r="alem">Сөз әлемі</a>
+      <a href="#test" data-r="test">Біліміңді сына</a>
+      <a href="#dariger" data-r="dariger">Сөз дәрігері</a>
+      <a href="#sheber" data-r="sheber">Шеберхана</a>
+      <a href="#zertteu" data-r="zertteu">Зерттеу</a>
+    </nav>
+    <div class="top-right">
+      <span class="vit" title="Жиналған дәрумендер"><svg><use href="#i-pill"/></svg><b id="vit-count">0</b></span>
+      <button class="avatar" id="btn-profile" type="button" aria-label="Менің профилім"><span id="avatar-letter">?</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ===================== БАСТЫ БЕТ ===================== -->
+<section class="page" id="page-home">
+  <div class="hero">
+    <div class="hero-in">
+      <div class="hero-text">
+        <p class="kicker">Ғылыми жоба · 8–10 жасар балаларға</p>
+        <h1>Сленгтен әдеби сөзге</h1>
+        <p class="lead">Балалардың сөздік қорын ойын, тест және шығармашылық тапсырмалар арқылы дамытатын интерактивті платформа.</p>
+        <p class="slogan">«Сөзді таны, мағынасын аш, әдеби тілде сөйле!»</p>
+        <div class="hero-btns">
+          <a class="btn btn-sun btn-lg" href="#alem"><svg><use href="#i-play"/></svg>Бастау</a>
+          <a class="btn btn-white btn-lg" href="#test"><svg><use href="#i-quiz"/></svg>Тест тапсыру</a>
+        </div>
+        <ul class="hero-facts">
+          <li><b>30</b> сленг сөз</li>
+          <li><b>20</b> сұрақ</li>
+          <li><b>5</b> ойын</li>
+          <li><b id="hero-learned">0</b> үйрендің</li>
+        </ul>
+      </div>
+      <div class="hero-scene" aria-hidden="true">
+        <svg viewBox="0 0 520 440" preserveAspectRatio="xMidYMax meet">
+          <circle cx="270" cy="210" r="170" fill="#ffffff" opacity=".18"/>
+          <circle cx="270" cy="210" r="120" fill="#ffffff" opacity=".18"/>
+          <g fill="#fff">
+            <g opacity=".95"><circle cx="70" cy="70" r="22"/><circle cx="98" cy="62" r="28"/><circle cx="128" cy="74" r="20"/><rect x="58" y="72" width="82" height="22" rx="11"/></g>
+            <g opacity=".8"><circle cx="420" cy="50" r="16"/><circle cx="442" cy="42" r="22"/><circle cx="466" cy="54" r="15"/><rect x="408" y="52" width="70" height="17" rx="8"/></g>
+          </g>
+          <circle cx="455" cy="130" r="26" fill="#ffd23f" stroke="#f2a900" stroke-width="4"/>
+          <path d="M0 360q120-60 260-24t260-14v118H0z" fill="#7fe0a5"/>
+          <path d="M0 392q140-42 270-6t250-6v60H0z" fill="#2fbf71"/>
+          <g transform="translate(78 250)">
+            <rect x="-7" y="40" width="14" height="70" rx="5" fill="#9a6a44" stroke="#1f2f46" stroke-width="3.5"/>
+            <circle cx="-22" cy="34" r="30" fill="#2fbf71" stroke="#1f2f46" stroke-width="3.5"/>
+            <circle cx="22" cy="30" r="32" fill="#4fd38a" stroke="#1f2f46" stroke-width="3.5"/>
+            <circle cx="0" cy="4" r="34" fill="#5fdc95" stroke="#1f2f46" stroke-width="3.5"/>
+            <circle cx="-10" cy="0" r="6" fill="#ff6b6b" stroke="#1f2f46" stroke-width="2.5"/>
+            <circle cx="18" cy="24" r="6" fill="#ffd23f" stroke="#1f2f46" stroke-width="2.5"/>
+            <circle cx="-26" cy="34" r="6" fill="#ff6b6b" stroke="#1f2f46" stroke-width="2.5"/>
+          </g>
+          <use href="#doctor" x="180" y="150" width="200" height="240"/>
+          <g transform="translate(420 330) rotate(-25)"><rect x="-22" y="-10" width="44" height="20" rx="10" fill="#fff" stroke="#1f2f46" stroke-width="3.5"/><path d="M0-10h12a10 10 0 0 1 0 20H0z" fill="#ff8fa3" stroke="#1f2f46" stroke-width="3.5"/></g>
+          <g transform="translate(470 372) rotate(20)"><rect x="-18" y="-8" width="36" height="16" rx="8" fill="#fff" stroke="#1f2f46" stroke-width="3"/><path d="M0-8h10a8 8 0 0 1 0 16H0z" fill="#ffd23f" stroke="#1f2f46" stroke-width="3"/></g>
+          <g transform="translate(160 392) rotate(10)"><rect x="-16" y="-8" width="32" height="16" rx="8" fill="#fff" stroke="#1f2f46" stroke-width="3"/><path d="M0-8h8a8 8 0 0 1 0 16H0z" fill="#2fa9f5" stroke="#1f2f46" stroke-width="3"/></g>
+        </svg>
+        <span class="bub b1"><s>Окей</s><i>→</i>Жарайды</span>
+        <span class="bub b2"><s>Гоу</s><i>→</i>Кеттік</span>
+        <span class="bub b3"><s>Топ</s><i>→</i>Тамаша</span>
+        <span class="bub b4"><s>Чилл</s><i>→</i>Тынығу</span>
+      </div>
+    </div>
+    <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30C240 70 480 0 720 22s480 34 720 4v34H0z" fill="#fff"/></svg>
+  </div>
+
+  <div class="band">
+    <div class="wrap">
+      <h2 class="h2">Платформа төрт парақшадан тұрады</h2>
+      <p class="sub">Әр парақша сөзді танудан бастап, оны өмірде қолдануға дейін жетелейді.</p>
+      <div class="sec-grid">
+        <a class="sec-card c-sky" href="#alem">
+          <span class="sec-ic"><svg><use href="#i-book"/></svg></span>
+          <span class="sec-n">1-парақша</span>
+          <h3>Сөз әлемі</h3>
+          <p>Сленг сөздер мен әдеби баламаларын үйрену</p>
+          <span class="sec-go">Ашу <svg><use href="#i-right"/></svg></span>
+        </a>
+        <a class="sec-card c-sun" href="#test">
+          <span class="sec-ic"><svg><use href="#i-quiz"/></svg></span>
+          <span class="sec-n">2-парақша</span>
+          <h3>Біліміңді сына</h3>
+          <p>Интерактивті тест тапсыру</p>
+          <span class="sec-go">Ашу <svg><use href="#i-right"/></svg></span>
+        </a>
+        <a class="sec-card c-green" href="#dariger">
+          <span class="sec-ic"><svg><use href="#i-steth"/></svg></span>
+          <span class="sec-n">3-парақша</span>
+          <h3>Сөз дәрігері</h3>
+          <p>Ойын арқылы білімді бекіту</p>
+          <span class="sec-go">Ашу <svg><use href="#i-right"/></svg></span>
+        </a>
+        <a class="sec-card c-pink" href="#sheber">
+          <span class="sec-ic"><svg><use href="#i-gem"/></svg></span>
+          <span class="sec-n">4-парақша</span>
+          <h3>Сөз зергерінің шеберханасы</h3>
+          <p>Шығармашылық тапсырмалар, жеке сөздік және жетістіктер</p>
+          <span class="sec-go">Ашу <svg><use href="#i-right"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="band band-sky">
+    <div class="wrap">
+      <h2 class="h2">Бала сөзді жай ғана жаттамайды</h2>
+      <p class="sub">«Сөз зергері» платформасында әр сөз бес қадамнан өтеді.</p>
+      <ol class="route">
+        <li><span class="st"><svg><use href="#i-search"/></svg></span><b>Таниды</b><small>Сленг сөзді байқайды</small></li>
+        <li><span class="st"><svg><use href="#i-book"/></svg></span><b>Түсінеді</b><small>Мағынасын ашады</small></li>
+        <li><span class="st"><svg><use href="#i-gem"/></svg></span><b>Табады</b><small>Әдеби баламасын іздейді</small></li>
+        <li><span class="st"><svg><use href="#i-pen"/></svg></span><b>Қолданады</b><small>Сөйлемде пайдаланады</small></li>
+        <li><span class="st"><svg><use href="#i-trophy"/></svg></span><b>Бақылайды</b><small>Жетістігін көреді</small></li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap two">
+      <div>
+        <h2 class="h2">Бүгінгі сөз</h2>
+        <p class="sub">Карточканы басып, әдеби баламасын көр.</p>
+        <div id="home-word"></div>
+      </div>
+      <div>
+        <h2 class="h2">Жобаның ойын идеялары</h2>
+        <p class="sub">Үстел үсті ойынының идеялары цифрлық форматқа көшірілді.</p>
+        <div class="ideas">
+          <div class="idea"><svg class="doc-mini"><use href="#doctor"/></svg><div><b>Сөз дәрігері</b><p>Кейіпкер балаға тапсырма беріп, сленгпен «ауырған» сөйлемдерді емдеуге көмектеседі.</p></div></div>
+          <div class="idea"><span class="idea-ic ic-green"><svg><use href="#i-leaf"/></svg></span><div><b>Әдеби шипа</b><p>Әр сленг сөздің «емі» — оның әдемі әдеби баламасы.</p></div></div>
+          <div class="idea"><span class="idea-ic ic-sun"><svg><use href="#i-pill"/></svg></span><div><b>Дәрумендер</b><p>Әр дұрыс жауап үшін виртуалды дәрумен беріледі. Дәрумендер «Сөз ағашын» өсіреді.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band band-green">
+    <div class="wrap two">
+      <div>
+        <h2 class="h2">Зерттеу нәтижесі</h2>
+        <p class="sub">Тәжірибеден кейін әдеби баламаны білу мен сөйлемде қолдану көрсеткіштері екі есеге жуық өсті.</p>
+        <a class="btn btn-white" href="#zertteu"><svg><use href="#i-chart"/></svg>Толық зерттеу</a>
+      </div>
+      <div class="panel" id="home-chart"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== СӨЗ ӘЛЕМІ ===================== -->
+<section class="page" id="page-alem" hidden>
+  <div class="phead ph-sky">
+    <div class="wrap phead-in">
+      <div>
+        <p class="kicker">1-парақша</p>
+        <h1>Сөз әлемі</h1>
+        <p class="lead">«Сөз әлеміне» қош келдің! Күнделікті өмірде қандай сөздерді жиі қолданасың? Олардың қазақ тіліндегі әдемі баламаларын білесің бе? Кел, бірге үйренейік!</p>
+      </div>
+      <div class="pmeter">
+        <span>Үйренген сөздерің</span>
+        <b><span id="alem-count">0</span>/30</b>
+        <div class="bar"><i id="alem-bar"></i></div>
+      </div>
+    </div>
+  </div>
+  <div class="band">
+    <div class="wrap">
+      <div class="toolbar">
+        <label class="search"><svg><use href="#i-search"/></svg><input id="word-search" type="search" placeholder="Сөзді ізде: окей, тамаша…" autocomplete="off"></label>
+        <div class="chips" role="group" aria-label="Сүзгі">
+          <button class="chip on" data-f="all" type="button">Барлығы</button>
+          <button class="chip" data-f="today" type="button"><svg><use href="#i-cal"/></svg>Бүгінгі 5 жаңа сөз</button>
+          <button class="chip" data-f="learned" type="button"><svg><use href="#i-check"/></svg>Мен үйренген сөздер</button>
+          <button class="chip" data-f="saved" type="button"><svg><use href="#i-bookmark"/></svg>Сақталғандар</button>
+          <button class="chip chip-sun" id="btn-random" type="button"><svg><use href="#i-shuffle"/></svg>Кездейсоқ сөз</button>
+        </div>
+      </div>
+      <div class="wgrid" id="word-grid"></div>
+      <p class="note">Бастапқы сөздіктегі кемсітуші реңкі бар бір сөз 8–10 жастағы балаларға арналған платформаға енгізілген жоқ. Әдеби баламалар сөйлемнің мағынасына қарай таңдалады.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ТЕСТ ===================== -->
+<section class="page" id="page-test" hidden>
+  <div class="phead ph-sun">
+    <div class="wrap phead-in">
+      <div>
+        <p class="kicker">2-парақша</p>
+        <h1>Біліміңді сына</h1>
+        <p class="lead">Сленг сөздерді түсінуіңді, әдеби баламаларын білуіңді және сөйлемде қолдана алуыңды тексер.</p>
+      </div>
+      <div class="pmeter">
+        <span>Соңғы нәтижең</span>
+        <b id="test-last">—</b>
+        <div class="bar"><i id="test-bar"></i></div>
+      </div>
+    </div>
+  </div>
+  <div class="band">
+    <div class="wrap" id="test-root"></div>
+  </div>
+</section>
+
+<!-- ===================== СӨЗ ДӘРІГЕРІ ===================== -->
+<section class="page" id="page-dariger" hidden>
+  <div class="phead ph-green">
+    <div class="wrap phead-in">
+      <div>
+        <p class="kicker">3-парақша</p>
+        <h1>Сөз дәрігері</h1>
+        <p class="lead">Үстел үсті ойынының цифрлық нұсқасы. Дәрігер саған тапсырма береді, ал дұрыс жауаптарың үшін виртуалды дәрумендер таратады.</p>
+      </div>
+      <div class="pmeter">
+        <span>Аяқталған ойындар</span>
+        <b><span id="games-count">0</span>/5</b>
+        <div class="bar"><i id="games-bar"></i></div>
+      </div>
+    </div>
+  </div>
+  <div class="band">
+    <div class="wrap">
+      <div class="doc-say">
+        <svg class="doc-fig"><use href="#doctor"/></svg>
+        <p class="say" id="doc-say">Сәлем! Мен — Сөз дәрігерімін. Сленгпен «ауырған» сөздерді бірге емдейік!</p>
+      </div>
+      <div id="game-root"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ШЕБЕРХАНА ===================== -->
+<section class="page" id="page-sheber" hidden>
+  <div class="phead ph-pink">
+    <div class="wrap phead-in">
+      <div>
+        <p class="kicker">4-парақша</p>
+        <h1>Сөз зергерінің шеберханасы</h1>
+        <p class="lead">Үйренген сөздеріңді өмірде қолданатын шығармашылық шеберхана.</p>
+      </div>
+      <div class="pmeter">
+        <span>Қазіргі дәрежең</span>
+        <b id="sh-level">Жас ізденуші</b>
+        <div class="bar"><i id="sh-bar"></i></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap">
+      <div class="tree-row">
+        <div class="panel tree-panel">
+          <div class="panel-h"><h2 class="h3">Сөз ағашы</h2><span class="tag" id="tree-stage">Өскін</span></div>
+          <div class="tree-box" id="tree-box"></div>
+          <p class="small">Әр үйренген сөз — жаңа жапырақ. 20 сөзден кейін ағаш гүлдейді, 30 сөзде жеміс береді.</p>
+          <div class="tree-steps" id="tree-steps"></div>
+        </div>
+        <div class="panel">
+          <div class="panel-h"><h2 class="h3">Менің жетістіктерім</h2><svg class="ic"><use href="#i-trophy"/></svg></div>
+          <div class="stats" id="stats"></div>
+          <div class="badges" id="badges"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band band-soft">
+    <div class="wrap two">
+      <div class="panel">
+        <div class="panel-h"><h2 class="h3">Күннің көркем сөзі</h2><span class="tag" id="wod-day">1-күн</span></div>
+        <div id="wod"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-h"><h2 class="h3">Әдеби тіл челленджі</h2><span class="tag" id="ch-count">0/7</span></div>
+        <p class="small">Әр күннің тапсырмасын орындаған соң «Орындадым» батырмасын бас — күнтізбеде жасыл белгі пайда болады.</p>
+        <ol class="cal" id="challenge"></ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap two">
+      <div class="panel">
+        <div class="panel-h"><h2 class="h3">Сөйлем құрастыру алаңы</h2><span class="tag" id="build-n">1/8</span></div>
+        <div id="builder"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-h"><h2 class="h3">Менің жеке сөздігім</h2><span class="tag" id="dict-n">0</span></div>
+        <form class="dform" id="dict-form" autocomplete="off">
+          <input id="d-w" placeholder="Жаңа сөз" maxlength="40" required>
+          <input id="d-b" placeholder="Әдеби баламасы" maxlength="60" required>
+          <input id="d-s" placeholder="Менің сөйлемім" maxlength="160">
+          <button class="btn btn-green" id="d-submit" type="submit"><svg><use href="#i-plus"/></svg><span>Қосу</span></button>
+        </form>
+        <div class="scroll"><table class="dtable stack"><thead><tr><th>Жаңа сөз</th><th>Әдеби баламасы</th><th>Менің сөйлемім</th><th></th></tr></thead><tbody id="dict-body"></tbody></table></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band band-sun">
+    <div class="wrap">
+      <h2 class="h2">«Сөз зергері» сертификаты</h2>
+      <p class="sub">Барлық негізгі тапсырманы орындаған балаға электрондық сертификат беріледі.</p>
+      <div class="cert-row">
+        <ul class="req" id="cert-req"></ul>
+        <div class="cert-wrap" id="cert-wrap"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ЗЕРТТЕУ ===================== -->
+<section class="page" id="page-zertteu" hidden>
+  <div class="phead ph-sky">
+    <div class="wrap phead-in">
+      <div>
+        <p class="kicker">Ғылыми жоба</p>
+        <h1>Сленгтен әдеби сөзге</h1>
+        <p class="lead">8–10 жасар балалардың сөздік қорын дамыту. Платформа зерттеу нәтижесін өлшейтін цифрлық құрал ретінде жасалды.</p>
+      </div>
+      <div class="pmeter">
+        <span>Ең үлкен өсім</span>
+        <b>+35 п.т.</b>
+        <div class="bar"><i style="width:70%"></i></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap two">
+      <div class="panel">
+        <div class="panel-h"><h2 class="h3">Сөздік қордың даму динамикасы</h2></div>
+        <p class="small">Тәжірибеге дейінгі және кейінгі көрсеткіштер, %.</p>
+        <div id="res-chart"></div>
+      </div>
+      <div class="prose">
+        <h2 class="h3">Жобаның мақсаты</h2>
+        <p>Ойын, тест және шығармашылық тапсырмалар арқылы балалардың сөздік қорын байыту, әдеби сөздерді күнделікті өмірде қолдануға дағдыландыру. Жобадағы «Сөз дәрігері», «Әдеби шипа», «Дәрумендер» идеялары цифрлық форматқа көшірілді.</p>
+        <h2 class="h3">Ғылыми жаңалығы</h2>
+        <p>Сленг сөздерді әдеби баламаларымен алмастыруға бағытталған ойын әдістемесі цифрлық форматқа бейімделді. Сөздік, интерактивті тест, ойын, шығармашылық тапсырмалар және жеке жетістіктерді бақылау жүйесі бір платформаға біріктірілді.</p>
+        <p>Бұл оқушының сөздік қорының даму динамикасын бақылауға және үйренген сөздерін күнделікті сөйлеу барысында қолдануға мүмкіндік береді.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="band band-soft">
+    <div class="wrap two">
+      <div class="prose">
+        <h2 class="h3">Бастапқы және қорытынды тест</h2>
+        <p>Бала алғаш рет тест тапсырып, «Нәтижемді сақтау» батырмасын басқанда — бұл <b>бастапқы</b> нәтиже. Тапсырмалар мен ойындардан кейін қайта тапсырып сақтаған нәтиже — <b>қорытынды</b>. Диаграмма үш көрсеткіш бойынша автоматты түрде салынады:</p>
+        <ul class="ticks">
+          <li><b>Сленгті тану</b> — «нені білдіреді?» типті сұрақтар</li>
+          <li><b>Әдеби баламасын білу</b> — баламаны табу сұрақтары</li>
+          <li><b>Сөйлемде қолдану</b> — екінші деңгей, сөйлемді әдеби тілге айналдыру</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <div class="panel-h"><h2 class="h3">Менің нәтижелерімнің өзгерісі</h2></div>
+        <div id="my-chart"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap">
+      <h2 class="h2">Платформаның құрамы</h2>
+      <div class="scroll">
+        <table class="ptable stack">
+          <thead><tr><th>Парақша</th><th>Атауы</th><th>Қызметі</th><th>Мазмұны</th></tr></thead>
+          <tbody>
+            <tr><td data-l="Парақша">1</td><td data-l="Атауы"><a href="#alem">Сөз әлемі</a></td><td data-l="Қызметі">Сленг сөздер мен әдеби баламаларын үйрену</td><td data-l="Мазмұны">30 сөз карточкасы, іздеу, тыңдау, жеке сөздікке сақтау</td></tr>
+            <tr><td data-l="Парақша">2</td><td data-l="Атауы"><a href="#test">Біліміңді сына</a></td><td data-l="Қызметі">Интерактивті тест тапсыру</td><td data-l="Мазмұны">20 сұрақ, 2 деңгей, 4 марапат дәрежесі</td></tr>
+            <tr><td data-l="Парақша">3</td><td data-l="Атауы"><a href="#dariger">Сөз дәрігері</a></td><td data-l="Қызметі">Ойын арқылы білімді бекіту</td><td data-l="Мазмұны">5 ойын, дәрумендер, ұпай, жұлдыздар</td></tr>
+            <tr><td data-l="Парақша">4</td><td data-l="Атауы"><a href="#sheber">Шеберхана</a></td><td data-l="Қызметі">Шығармашылық тапсырмалар, жеке сөздік және жетістіктер</td><td data-l="Мазмұны">Күннің сөзі, челлендж, сөз ағашы, сертификат</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Платформа балалардың толық аты-жөнін, телефон нөмірін немесе басқа жеке деректерін сұрамайды: бала тек бүркеншік атпен жұмыс істейді. Барлық нәтиже тек осы құрылғының жадында сақталады.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <a class="logo" href="#home"><span class="logo-mark"><svg><use href="#i-gem"/></svg></span><span class="logo-txt"><b>Сөз зергері</b><small>Сленгтен әдеби сөзге</small></span></a>
+      <p>«Сленгтен әдеби сөзге: 8–10 жасар балалардың сөздік қорын дамыту» ғылыми жобасының цифрлық өнімі.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="#alem">Сөз әлемі</a><a href="#test">Біліміңді сына</a><a href="#dariger">Сөз дәрігері</a><a href="#sheber">Шеберхана</a><a href="#zertteu">Зерттеу</a>
+    </nav>
+    <p class="foot-slogan">«Сөзді таны, мағынасын аш, әдеби тілде сөйле!»</p>
+  </div>
+</footer>
+
+<nav class="bnav" aria-label="Мобильді мәзір">
+  <a href="#alem" data-r="alem"><svg><use href="#i-book"/></svg>Сөздер</a>
+  <a href="#test" data-r="test"><svg><use href="#i-quiz"/></svg>Тест</a>
+  <a href="#dariger" data-r="dariger"><svg><use href="#i-steth"/></svg>Ойындар</a>
+  <a href="#sheber" data-r="sheber"><svg><use href="#i-gem"/></svg>Шеберхана</a>
+  <a href="#zertteu" data-r="zertteu"><svg><use href="#i-chart"/></svg>Зерттеу</a>
+</nav>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true">
+    <button class="modal-x" id="modal-x" type="button" aria-label="Жабу"><svg><use href="#i-x"/></svg></button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
